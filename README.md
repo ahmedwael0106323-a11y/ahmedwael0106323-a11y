@@ -1,181 +1,49 @@
-<div align="center">
+![Hey, I'm Cyris. Full-stack developer in New Zealand, building tools for AI agents at Sudolabs.](./header.svg)
 
-# *Hi, I'm Gifta*
+[![X Follow](https://img.shields.io/twitter/follow/sudo_overflow?color=000000&logo=x&style=for-the-badge&label=Follow)](https://x.com/sudo_overflow) &nbsp; [![GitHub followers](https://img.shields.io/github/followers/CyrisXD?logo=GitHub&style=for-the-badge)](https://github.com/CyrisXD) &nbsp; [![GitHub Stars](https://img.shields.io/github/stars/CyrisXD?logo=github&style=for-the-badge)](https://github.com/CyrisXD) &nbsp; [![GitHub Sponsors](https://img.shields.io/github/sponsors/CyrisXD?color=BF4B8A&logo=githubsponsors&style=for-the-badge&label=Sponsor%20on%20Github)](https://github.com/sponsors/CyrisXD)
 
-<a href="https://github.com/stefani-gifta">![Gifta's metrics](metrics-base.svg)</a>
+# 👋 &nbsp;Hi there
 
-### <sup>LET'S CONNECT!</sup>
+I'm Cyris, a self-taught senior full-stack developer in New Zealand with 17 years of shipping software for award-winning campaigns, NZ enterprises and email marketing. I run [Sudolabs](https://sudolabs.nz), building custom web apps and automations.
 
-Visit [my website](https://stefani-gifta.vercel.app/) or connect with me on:
+These days most of my open-source work is tooling for AI agents: keeping them running, letting them reach you, seeing what they've changed, and keeping the bots out of your repos and your replies. Outside of that it's home labs, home automation and 3D printing.
 
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://linkedin.com/in/stefani-gifta-ganda)
-[![CodePen](https://custom-icon-badges.demolab.com/badge/CodePen-595858?&logo=codepen-white&logoColor=black)](https://codepen.io/stefanigifta)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/stefanigifta)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:stefanigiftaganda@gmail.com)
+&nbsp;
 
-<br>
+## 🚀 &nbsp;What I'm building
 
----
+| Project | What it does |
+| --- | --- |
+| 🧹&nbsp;[**Reply&nbsp;Hygiene**](https://github.com/CyrisXD/reply-hygiene) | Chrome extension that blocks the AI reply accounts on the blockedforaireply.com list from your X account, slowly and within X's rate limits. [Website](https://replyhygiene.sudolabs.nz/) · [Chrome Web Store](https://chromewebstore.google.com/detail/reply-hygiene/mcoecledhnlpaoijfkkabfefefeolkhj) |
+| 🌿&nbsp;[**Gitview**](https://github.com/CyrisXD/gitview-for-claude) | Claude Code plugin with a live branch and commit graph beside the chat, inline diffs, and git actions you confirm before they run. |
+| 🔥&nbsp;[**Pilot&nbsp;Light**](https://github.com/CyrisXD/pilot-light) | Keep your MacBook awake with the lid closed so AI agents keep working, on under a third of the power. [pilotlight.sudolabs.nz](https://pilotlight.sudolabs.nz) |
+| 📬&nbsp;[**agent&#8209;notify**](https://github.com/CyrisXD/agent-notify) | Let Claude, ChatGPT, Grok Bot and any MCP agent email you when something needs your attention. Free, private, one-click deploy to Cloudflare Workers. |
+| 🛡️&nbsp;[**block&#8209;clankers**](https://github.com/CyrisXD/block-clankers) | Auto-block known spam bot accounts from your GitHub account and every org you admin. |
 
-<br>
+🤝 &nbsp;I also contribute to [**Rakazo**](https://github.com/CyrisXD/rakazo), an open-source Grok Bot alternative where you choose your own model and sandbox. [rakazo.com](https://rakazo.com)
 
-### <ins><sup>TOPICS I'VE WORKED ON</sup></ins>
+&nbsp;
 
-<a href="https://github.com/marketplace/actions/word-cloud-repo-topics">![Topics from repositories](topics.svg)</a>
+## ✏️ &nbsp;Latest from the blog
 
-### <ins><sup>MY TECH STACK</sup></ins>
+<!-- BLOG-POST-LIST:START -->
+- [Reply Hygiene: Clear AI Reply Accounts Out of X, Without Babysitting It](https://sudolabs.nz/blog/reply-hygiene-block-ai-reply-accounts-on-x)
+- [Gitview: See What Claude Is Doing to Your Repository, As It Happens](https://sudolabs.nz/blog/gitview-live-git-graph-for-claude-code)
+- [Pilot Light: Keep Your Agents Running With the MacBook Lid Closed](https://sudolabs.nz/blog/pilot-light-macbook-lid-closed-agents)
+- [Reverse Engineer Everything: the free alternatives the AI clone wave has produced so far](https://sudolabs.nz/blog/reverse-engineer-everything-free-alternatives-ai-clone-wave)
+- [Agent-notify: Let Your AI Agents Email You When It Matters](https://sudolabs.nz/blog/agent-notify-let-your-ai-agents-email-you-when-it-matters)
+<!-- BLOG-POST-LIST:END -->
 
-<br>
+&nbsp;
 
-<sup>`PERSONAL FAVS:`ㅤ</sup>
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
-![Flask](https://img.shields.io/badge/Flask-%23000.svg?style=flat&logo=flask&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)
+## 🧰 &nbsp;My toolbox
 
-<br>
+[![My toolbox](https://skillicons.dev/icons?i=ts,js,vue,nodejs,adonis,astro,react,nextjs,tailwind,swift,python,postgres,docker,cloudflare,linux,githubactions&perline=8)](https://skillicons.dev)
 
-<details>
-<summary><ins><sup>OTHER TECHNOLOGIES USED:</sup></ins></summary>
+&nbsp;
 
-<br>
+## 📊 &nbsp;Stats
 
-<sup>`Languages`ㅤ</sup>
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
-![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=flat&logo=php&logoColor=white)
-![R](https://img.shields.io/badge/R-%23276DC3.svg?style=flat&logo=r&logoColor=white)
+![GitHub Streak](https://streak-stats.demolab.com/?user=CyrisXD&theme=dark&background=09090b&border=27272a&ring=34d399&fire=34d399&currStreakLabel=34d399&sideLabels=a1a1aa&dates=71717a&currStreakNum=f4f4f5&sideNums=f4f4f5&stroke=27272a)
 
-<sup>`Frontend`ㅤ</sup>
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
-![jQuery](https://img.shields.io/badge/jQuery-%230769AD.svg?style=flat&logo=jquery&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material%20UI-%230081CB.svg?style=flat&logo=mui&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-%23CC6699.svg?style=flat&logo=sass&logoColor=white)
-
-<sup>`Backend`ㅤ</sup>
-![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=flat&logo=laravel&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=flutter&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37.svg?style=flat&logo=postman&logoColor=white)
-![Composer](https://img.shields.io/badge/Composer-885630.svg?style=flat&logo=composer&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=Node.js&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837.svg?style=flat&logo=npm&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-000000.svg?style=flat&logo=json&logoColor=white)
-
-<sup>`Databases & Cloud`ㅤ</sup>
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=flat&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white)
-![Microsoft SQL Server](https://custom-icon-badges.demolab.com/badge/Microsoft%20SQL%20Server-CC2927?logo=mssqlserver-white&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-131415.svg?style=flat&logo=railway&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-327FC7.svg?style=flat&logo=github&logoColor=white)
-
-<sup>`Data Science & AI`ㅤ</sup>
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=pytorch&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white)
-![Matplotlib](https://custom-icon-badges.demolab.com/badge/Matplotlib-71D291?logo=matplotlib&logoColor=fff)
-![Optuna](https://img.shields.io/badge/Optuna-002C76.svg?style=flat&logo=optuna&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833.svg?style=flat&logo=anaconda&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626.svg?style=flat&logo=jupyter&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E.svg?style=flat&logo=huggingface&logoColor=black)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00.svg?style=flat&logo=googlecolab&logoColor=white)
-
-<sup>`Design & Productivity`ㅤ</sup>
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white)
-![Canva](https://custom-icon-badges.demolab.com/badge/Canva-%2300C4CC.svg?&logo=canva&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=flat&logo=wordpress&logoColor=white)
-![Blogger](https://img.shields.io/badge/Blogger-%23FF5722.svg?style=flat&logo=blogger&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-%23000000.svg?style=flat&logo=markdown&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-%23008080.svg?style=flat&logo=latex&logoColor=white)
-![Perplexity](https://img.shields.io/badge/Perplexity-1FB8CD.svg?style=flat&logo=perplexity&logoColor=white)
-
-<sup>`DevOps & Version Control`ㅤ</sup>
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=flat&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-%23049fd9.svg?style=flat&logo=cisco&logoColor=white)
-
-</details>
-
-<br>
-
----
-
-<br>
-
-### <ins><sup>FUN FACTS</sup></ins>
-
-<br>
-
-<!--START_SECTION:fun-facts-->
-I'm an afternoon warrior
-
-```text
-Morning                  109 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.52%
-Daytime                  398 commits         ██████████░░░░░░░░░░░░░░░   38.42%
-Evening                  363 commits         █████████░░░░░░░░░░░░░░░░   35.04%
-Night                    166 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.02%
-```
-
-I'm most productive on Friday
-
-```text
-Sunday                   157 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.15%
-Monday                   123 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.87%
-Tuesday                  160 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.44%
-Wednesday                155 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.96%
-Thursday                 139 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.42%
-Friday                   190 commits         █████░░░░░░░░░░░░░░░░░░░░   18.34%
-Saturday                 112 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.81%
-```
-
-My most used language is JavaScript
-
-```text
-JavaScript               12 repos            ████████░░░░░░░░░░░░░░░░░   33.33%
-HTML                     9 repos             ██████░░░░░░░░░░░░░░░░░░░   25.00%
-TypeScript               4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11%
-Jupyter Notebook         3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.33%
-CSS                      3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.33%
-Blade                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.56%
-Python                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.78%
-C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.78%
-Java                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.78%
-```
-
-
-
- *Last updated on Mon, 30 Nov 2026 13:43:18 WIB*
-<!--END_SECTION:fun-facts-->
-
-<!-- <br>
-
-### <ins><sup>CHECK OUT MY FAVORITE PROJECTS BELOW</sup></ins>
-
-<br>
-
-![Gifta's fav repos](metrics-repositories.svg)
-
-</div> -->
-
-<!--
-stefani-gifta/stefani-gifta is a ✨ _special_ ✨ repository because its<sup>`README.md`<sup>(this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
-Helped by https://gprm.itsvg.in/
--->
+<a rel="me" href="https://mastodon.nz/@Sudo_Overflow">Follow me on Mastodon</a> · [sudolabs.nz](https://sudolabs.nz)
